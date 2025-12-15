@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korzinka</title>
+    <link rel="stylesheet" href="korzinka.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- header start -->
+
+    <div class="header">
+        <div class="header__main">
+            <div class="header__top">
+                <div class="headericon__div">
+                    <img src="./../husanboy.pic/image 1.png" alt="" class="header__log">
+                    <div class="headericon__textdiv">
+                        <p class="headertop__text">Бесплатный звонок</p>
+                        <p class="headertext__narh">8 800 080 5011</p>
+                    </div>
+                </div>
+
+                <input type="text" class="header__input" id="search-input" onkeyup="myFunction()" placeholder="Поиск товаров">
+
+                <div class="headerright__div">
+                    <div class="headerright__div2">
+                        <p class="headerrightdiv__joy"><i id="headerjoyicon" class="fa-solid fa-location-dot"
+                                style="color: #46C578"></i>ЕЦ-166/4</p>
+                        <p class="headerrightdiv__text">Нур-Султан</p>
+                    </div>
+                    <button class="header__btn">Войти</button>
+                </div>
+            </div>
+            <div class="menu">
+                <ul >
+                    <li><a href="#">Продукты <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Еда быстрого приготовления <i id="headerbottom"
+                        class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Консервы <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Напитки <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Бытовая химия <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Уход за собой <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#" style="color: #46C578;">Еще <i id="headerbottom"
+                        class="fa-solid fa-chevron-down" style="color: #46C578;"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+                <div class="headerb__div" style="background-color: #46C578;">
+                    <i class="fa-solid fa-cart-shopping" style="color: #fff;"></i>
+                    <div class="headerbdiv__d">
+                        <h5 class="headerbdiv__title">Корзина</h5>
+                        <p class="headerbd__text">2 400 г.</p>
+                    </div>
+                    <h6 class="headerb__div2">3</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- header finish  -->
+
+    <!-- korzinka bolim start -->
+
+<!-- The Modal -->
+<form class="form modal" id="myModal">
+
+  <!-- Modal content -->
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <div class="modal-btn">Промокод</div>
+    <div class="hr"></div>
+    <div class="span-btn">Введите промокод</div>
+    <input type="text" placeholder="XXXX" class="inputpro">
+    <button type="submit" class="sent">Oтправлять</button>
+  </div>
+
+</form>
+
+      <!-- //////////  -->
+
+    <div class="container">
+        <div class="container-left">
+            <div class="name-box">
+                <p class="name">Корзина</p>
+                <p class="name-left">Очистить корзину</p>
+             </div>
+
+             <div class="konfet-box konfet-box1">
+                <img src="./img/Picture.png" alt="" class="konfet-img">
+                <div class="korzinka-text">M&M’s шоколадные конфеты <span class="salom">130</span>
+                    гр <br>
+                <span class="sen">Осталось: 2 шт.</span></div>
+                <button class=" aksiyabtn">
+                    <b id="num1">--</b>
+                    <span id="result"> 1 </span>
+                    <b id="num2">+</b></button>
+                    <div class="korzinka-chislo"><div class="korzinka-chislo2">410 тг.</div>  <span class="chislo1">410 тг./шт.</span></div>
+                    <i class="fa-solid fa-x" id="none"></i>
+             </div>
+             <div class="konfet-box konfet-box2">
+                <img src="./img/Picture.png" alt="" class="konfet-img">
+                <div class="korzinka-text">M&M’s шоколадные конфеты <span class="salom">130</span>
+                    гр <br>
+                <span class="sen">Осталось: 2 шт.</span></div>
+                <button class=" aksiyabtn">
+                    <b id="num3">--</b>
+                    <span id="result2"> 1 </span>
+                    <b id="num4">+</b></button>
+                    <div class="korzinka-chislo"> <div class="korzinka-chislo3">410 тг.</div> <span class="chislo2">410 тг./шт.</span></div>
+                    <i class="fa-solid fa-x" id="none2"></i>
+             </div>
+             <div class="konfet-box konfet-box3">
+                <img src="./img/Picture.png" alt="" class="konfet-img">
+                <div class="korzinka-text">M&M’s шоколадные конфеты <span class="salom">130</span>
+                    гр <br>
+                <span class="sen">Осталось: 2 шт.</span></div>
+                <button class=" aksiyabtn">
+                    <b id="num5">--</b>
+                    <span id="result3"> 1 </span>
+                    <b id="num6">+</b></button>
+                    <div class="korzinka-chislo"> <div class="korzinka-chislo4">410 тг.</div> <span class="chislo3">410 тг./шт.</span></div>
+                    <i class="fa-solid fa-x" id="none3"></i>
+             </div>
+        </div>
+
+
+        <div class="container-right">
+            <div class="border">
+                <button class="zakas">Оформить заказ</button>
+                <button class="promokod">Использовать промокод</button>
+                <div class="span"><span>Количество единиц:</span><span class="birlik-soni">3</span></div>
+                <div class="span"><span>Итоговый вес:</span><span class="yakuniy-vazn">390 г.</span></div>
+                <div class="span"><span>Тип заказа:</span><span>бандероль</span></div>
+                <div class="span"><span>Сумма заказа:</span><span class="buyurtma-narx">1 230 тг.</span></div>
+                <div class="span"><span>Промокод:</span><span class="span2">- <span class="span2 promokod2">3 000</span> тг.</span></div>
+                <div class="span"><span>Cтоимость доставки</span><span class="dastafka">1 230 тг.</span></div>
+                <div class="span3"><span>Итого:</span><span class="span4">32 500 тг.</span></div>
+            </div>
+            <div class="minimal-summa">Минимальная сумма заказа: 4 000 тг.</div>
+        </div>
+    </div>
+
+        <!-- korzinka bolim finish -->
+
+        <!-- sveji aksiya start  -->
+
+    <div class="aksiya">
+        <div class="aksiya__main">
+            <div class="aksiya__textdiv">
+                <h1 class="aksiya__title">Свежие акции</h1>
+                <p class="aksiya__text">Cмотреть все</p>
+            </div>
+            <div class="aksiya__carddiv">
+                <div class="aksiya__card">
+                    <img src="../husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <div class="aksiyacard__div aksiyacardboshqa">
+                        <h4 class="aksiyacard__narh aksiyacardtan">24 320 тг.</h4>
+                        <button class="aksiyacard__btn">В корзину</button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="../husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <div class="aksiyacard__div aksiyacardboshqa">
+                        <h4 class="aksiyacard__narh aksiyacardtan">24 320 тг.</h4>
+                        <button class="aksiyacard__btn">В корзину</button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="../husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <div class="aksiyacard__div aksiyacardboshqa">
+                        <h4 class="aksiyacard__narh aksiyacardtan">24 320 тг.</h4>
+                        <button class="aksiyacard__btn">В корзину</button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="../husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <div class="aksiyacard__div aksiyacardboshqa">
+                        <h4 class="aksiyacard__narh aksiyacardtan">24 320 тг.</h4>
+                        <button class="aksiyacard__btn">В корзину</button>
+                    </div>
+                </div>
+                <img src="./img/Arrow button.png" alt="" class="arrowimg">
+            </div>
+        </div>
+    </div>
+
+    <!-- sveji aksiya finish  -->
+
+
+    <!-- footer start  -->
+
+    <div class="footer-container">
+        <div class="footer-bolim">
+            <div class="bolim1">О компании</div>
+            <div class="bolim1">Вопрос-Ответ</div>
+            <div class="bolim1">Новости</div>
+            <div class="bolim1">Контакты</div>
+            <div class="bolim1">Пополнение баланса</div>
+        </div>
+        <div class="footer-bolim2">
+            <div class="nomer">Бесплатно по Казахстану</div>
+            <div class="nomer1">8 800 080 50 11</div>
+            <div class="nomer1">8 727 225 50 11</div>
+        </div>
+    </div>
+
+    <div class="ulanishlar">
+        <div class="ulanish">
+            <div class="ulanish1">2020 © Convex</div>
+            <div class="ulanish1">Политика конфиденциальности</div>
+            <div class="ulanish1">Публичная оферта</div>
+            <div class="ulanish1">Условия возврата</div>
+            <div class="facebok"><i class="fa-brands fa-facebook-f"></i></div>
+            <div class="facebok"><i class="fa-brands fa-instagram"></i></div>
+            <div class="facebok"><i class="fa-brands fa-twitter"></i></div>
+            
+        </div>
+        <div class="ulanish2">
+            <img src="./img/age-limit 1.png" alt="">
+        </div>
+    </div>
+    
+
+
+
+
+    <script src="korzinka.js"></script>
+</body>
+</html>

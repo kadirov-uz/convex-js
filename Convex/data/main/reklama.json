@@ -1,0 +1,31 @@
+[
+    {
+        "title":"Всегда свежие молочные продукты",
+        "text":"Только качественные товары, за которыми мы всегда следим",
+    }
+    {
+        "image":"./husanboy.pic/Rectangle\ 3.png"
+    }
+]
+[
+    {
+        "image":"./husanboy.pic/artage-io-thumb-16198c8e109d22e6d72d411c890c655a 1.png"
+        "title":"Горячие блюда"
+        "text":"Вкуснейшие блюда из 4 ресторанов"
+    }
+    {
+        "image":"./husanboy.pic/m_m_PNG33 1.png"
+        "title":"Новинки"
+        "text":"Новые позиции"
+    }
+    {
+        "image":"./husanboy.pic/disc 1.png"
+        "title":"Акции"
+        "text":"Лучшие цены"
+    }
+    {
+        "image":"./husanboy.pic/image 5.png"
+        "title":"Комплекты"
+        "text":"Все в одном"
+    }
+]

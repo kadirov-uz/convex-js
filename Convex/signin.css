@@ -1,0 +1,537 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body__main{
+    width: 100%;
+    height: auto;
+}
+.signIn__page{
+    width: 100%;
+    height: 100vh;
+    background-color: #fff;
+}
+.signIn__header{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 2% auto;
+}
+.signIn__textdiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.signIn__text{
+    font-size: 15px;
+}
+#signIn__chiqish{
+    font-size: 30px;
+}
+.signIn__body{
+    width: 25%;
+    margin: 9% auto;
+    display: flex;
+    justify-self: start;
+    flex-direction: column;
+}
+.sin__vxod{
+    margin: 2% auto;
+}
+#signIn__bodydiv{
+    width: 100%;
+}
+#phone{
+    width: 320px;
+}
+.sintext__one{
+    margin: 2% 0;
+}
+.sinInput__two, .sinInput__one{
+    width: 100%;
+    height: 40px;
+    border-radius: 7px;
+    border: 1px solid #A7AED2;
+    font-size: 11px;
+    padding-left: 15px;
+    font-weight: 100;
+}
+.sintext__two{
+    margin: 2% 0;
+    margin-top: 4%;
+}
+.sindiv__one{
+    width: 100%;
+    margin: 2% 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.soindiv__two{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+}
+.sin__rectangle{
+    width: 15px;
+    height: 15px;
+    background-color: #F4F5FA;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.sinrectangle__text{
+    font-size: 12px;
+}
+.sin__texttwo{
+    font-size: 12px;
+    color: #46C578;
+}
+.sin__button{
+    width: 100%;
+    height: 40px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 100;
+    color: #fff;
+    background-color: #46C578;
+    border: none;
+    margin: 5% 0;
+    cursor: pointer;
+}
+.sinbtn__two{
+    width: 100%;
+    height: 40px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 100;
+    color: #46C578;
+    border: 2px solid #46C578;
+    margin: 5% 0;
+    background: none;
+    cursor: pointer;
+}
+.sin__textfour{
+    margin: 0% auto;
+    text-align: center;
+    font-weight: 100;
+}
+
+
+
+
+/* body__main2 */
+
+.body__main2{
+    width: 100%;
+    height: auto;
+    display: none;
+}
+.signIn__page{
+    width: 100%;
+    height: 100vh;
+    background-color: #fff;
+}
+.signIn__header{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 2% auto;
+}
+.signIn__textdiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.signIn__text{
+    font-size: 15px;
+}
+#signIn__chiqish{
+    font-size: 30px;
+}
+#signIn__body{
+    width: 25%;
+    margin: 0 auto;
+    display: flex;
+    justify-self: start;
+    flex-direction: column;
+}
+.sin__vxod{
+    margin: 2% auto;
+}
+.signIn__bodydiv{
+    width: 100%;
+}
+.sintext__one{
+    margin: 2% 0;
+}
+.sinInput__two, .sinInput__one{
+    width: 100%;
+    height: 40px;
+    border-radius: 7px;
+    border: 1px solid #A7AED2;
+    font-size: 11px;
+    padding-left: 15px;
+    font-weight: 100;
+}
+.sintext__two{
+    margin: 2% 0;
+    margin-top: 4%;
+}
+.sindiv__one{
+    width: 100%;
+    margin: 2% 0;
+    display: flex;
+    align-items: center;
+}
+.soindiv__two{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+}
+.sin__rectangle{
+    width: 15px;
+    height: 15px;
+    background-color: #F4F5FA;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+.sinrectangle__text{
+    width: 90%;
+    font-size: 11px;
+}
+.sinrectangle__text span{
+    font-size: 11px;
+    color: #46C578;
+}
+.sintext__two2{
+    font-size: 11px;
+    color: #A7AED2;
+    margin: 0 auto;
+    margin-top: -1%;
+    text-align: center;
+}
+.sin__texttwo{
+    font-size: 12px;
+    color: #46C578;
+}
+.sin__button{
+    width: 100%;
+    height: 40px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 100;
+    color: #fff;
+    background-color: #46C578;
+    border: none;
+    margin: 5% 0;
+    cursor: pointer;
+}
+.sinbtn__two2{
+    width: 100%;
+    height: 40px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 100;
+    color: #46C578;
+    border: 2px solid #46C578;
+    margin: 5% 0;
+    background: none;
+    cursor: pointer;
+}
+#phone2{
+    width: 320px;
+}
+.sin__textfour{
+    margin: 0% auto;
+    text-align: center;
+    font-weight: 100;
+}
+.sip__datadiv{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.signup__den1{
+    width: 100%;
+    height: 40px;
+    font-size: 17px;
+    border-radius: 7px;
+    border: 1px solid #A7AED2;
+    padding-left: 10px;
+}
+
+.sip__divtwo{
+    width: 100%;
+    
+    border-radius: 7px;
+    border: 1px solid #A7AED2;
+}
+#sip__select2{
+    width: 100%;
+    height: 40px;
+    border-radius: 7px;
+    border: 1px solid #A7AED2;
+}
+
+/* alert */
+
+.box__alert{
+    width: 400px;
+    height: 55px;
+    background-color: rgb(4, 139, 248);
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+.boxalert__text{
+    width: 87%;
+    height: 55px;
+    background-color: rgba(240, 246, 251, 0.678);
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+#boxtexticon{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(4, 139, 248);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.boxtxt__text{
+    font-weight: 100;
+    color: rgb(4, 139, 248);
+}
+.boxalert__btn{
+    width: 13%;
+    height: 55px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+#boxbtnicon{
+    font-size: 20px;
+}
+
+/* yashil alert  */
+
+.yashil{
+    width: 400px;
+    height: 55px;
+    background-color: rgb(8, 220, 8);
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+.yashil__text{
+    width: 87%;
+    height: 55px;
+    background-color: rgba(240, 246, 251, 0.678);
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+#yashiltxticon{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(8, 220, 8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.yashiltxt{
+    font-weight: 100;
+    color: rgb(8, 220, 8);
+}
+.yashiltextbtn{
+    width: 13%;
+    height: 55px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+#yashilbtnicon{
+    font-size: 20px;
+}
+
+/* qizil alert */
+
+.qizil{
+    width: 400px;
+    height: 55px;
+    background-color: rgb(244, 28, 28);
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+.qizil__text{
+    width: 87%;
+    height: 55px;
+    background-color: rgba(240, 246, 251, 0.678);
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+#qiziltexticon{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(244, 28, 28);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.qiziltxt__text{
+    font-weight: 100;
+    color: rgb(244, 28, 28);
+}
+.qizilalert__btn{
+    width: 13%;
+    height: 55px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+#qizilbtnicon{
+    font-size: 20px;
+}
+
+/* login alert  */
+
+.login__alert{
+    width: 400px;
+    height: 55px;
+    background-color: rgb(4, 139, 248);
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+.login__text{
+    width: 87%;
+    height: 55px;
+    background-color: rgba(240, 246, 251, 0.678);
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+#logintxticon{
+    width: 25px;
+    height: 25px;
+    background-color: rgb(4, 139, 248);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.logintxt__text{
+    font-weight: 100;
+    color: rgb(4, 139, 248);
+}
+.login__btn{
+    width: 13%;
+    height: 55px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+#loginbtn{
+    font-size: 20px;
+}
+.box__alert, .login__alert, .yashil, .qizil{
+    position: relative;
+}
+/* animatsiya */
+
+.alert__container{
+    position: fixed;
+    top: 30px;
+    right: 20px;
+    animation: showalert 0.3s ease forwards;
+}
+.box__toast::before{
+    content: "";
+    position: absolute;
+    bottom: 0%;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    animation: progress 3.5s linear forwards;
+    background-color: #0561ff;
+}
+.login__toast::before{
+    content: "";
+    position: absolute;
+    bottom: 0%;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    animation: progress 3.5s linear forwards;
+    background-color: #0561ff;
+}
+.yashil__toast::before{
+    content: "";
+    position: absolute;
+    bottom: 0%;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    animation: progress 3.5s linear forwards;
+    background-color: rgb(5, 143, 5);
+}
+.qizil__toast::before{
+    content: "";
+    position: absolute;
+    bottom: 0%;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    animation: progress 3.5s linear forwards;
+    background-color: rgb(172, 7, 7);
+}
+
+
+
+@keyframes showalert{
+    0%{
+        transform: translateX(100%);
+    }
+    40%{
+        transform: translateX(-5%);
+    }
+    80%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-10%);
+    }
+}
+@keyframes progress{
+    100%{
+        width: 0%;
+    }
+}

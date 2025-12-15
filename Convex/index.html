@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- nimadir -->
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convex</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!-- header page -->
+
+    <div class="header">
+        <div class="header__main">
+            <div class="header__top">
+                <div class="headericon__div">
+                    <img src="./husanboy.pic/image 1.png" alt="" class="header__log">
+                    <div class="headericon__textdiv">
+                        <p class="headertop__text">Бесплатный звонок</p>
+                        <p class="headertext__narh">8 800 080 5011</p>
+                    </div>
+                </div>
+
+                <input type="text" class="header__input" id="search-input" onkeyup="myFunction()" placeholder="Поиск товаров">
+
+                <div class="headerright__div">
+                    <div class="headerright__div2">
+                        <p class="headerrightdiv__joy"><i id="headerjoyicon" class="fa-solid fa-location-dot"
+                                style="color: #46C578"></i>ЕЦ-166/4</p>
+                        <p class="headerrightdiv__text">Нур-Султан</p>
+                    </div>
+                    <!-- location modal -->
+                    <div class="modal__ower">
+                        <div class="locModal">
+                            <div class="locModal__header">
+                                <div class="chiqish__div">
+                                    <i class="fa-solid fa-xmark " id="nimadir"
+                                        style="color: #0a0a0a; font-size: 20px; "></i>
+                                </div>
+                                <div class="loc__header">
+                                    <img src="./husanboy.pic/image 1.png" alt="loc Modal header icon"
+                                        class="locModal__icon">
+                                    <i id="headerjoyicon " class="fa-solid fa-location-dot alohidam"
+                                        style="color: #46C578"></i>
+                                    <p class="locModal__text">Выберите город/область</p>
+                                </div>
+                            </div>
+                            <div class="locModal__body">
+                                <div class="bolimlar__div">
+                                    <h3 class="bolimlar alohidab">Давлат</h3>
+                                    <h3 class="bolimlar viloyatb">Вилоят</h3>
+                                    <h3 class="bolimlar tumanb">Туман</h3>
+                                </div>
+                                <div class=" davlatd">
+                                    <div class="qator1">
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">A</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Australia</h4>
+                                                <h4 class="davlatlar">Austria</h4>
+                                                <h4 class="davlatlar">Albania</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">В</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Brazil</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">Ж</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Japan</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">З</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Zimbabwe</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="qator2">
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">K</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Kenya</h4>
+                                                <h4 class="davlatlar">Korea</h4>
+                                                <h4 class="davlatlar">Kazakhstan</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">M</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Mexico</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">П</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Portugal</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">C</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Canada</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="qator3">
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">T</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="davlatlar">Turkey</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+                                <div class=" viloyatd">
+                                    <div class="qator1">
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">A</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Andijon</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">В</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Buxoro</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">F</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Farg'ona</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">J</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Jizzax</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">N</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Namangan</h4>
+                                                <h4 class="viloyat">Navoi</h4>
+                                                
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="qator2">
+                                        
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">Q</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Qashqadaryo</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">S</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Samarqand</h4>
+                                                <h4 class="viloyat">Sirdaryo</h4>
+                                                <h4 class="viloyat">Surxandaryo</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">T</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Toshkent</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="qator3">
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">X</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="viloyat">Xorazim</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class=" tumand">
+                                    <div class="qator1">
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">A</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Amudaryo tumani</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">В</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Beruniy tumani</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">F</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Forish tumani</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">J</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Jarqorgon tumani</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">N</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Nishon tumani</h4>
+                                                <h4 class="tuman">Nurobod tumani</h4>
+                                                
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="qator2">
+                                        
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">Q</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Qoʻshrabot tumani</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">S</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Samarqand tumani</h4>
+                                                <h4 class="tuman">Sariosiyo tumani</h4>
+                                                <h4 class="tuman">Sirdaryo tumani</h4>
+                                            </div>
+                                        </div>
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">T</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Termiz tumani</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="qator3">
+                                        <div class="alfabit__a">
+                                            <h3 class="alfabit__nom">X</h3>
+                                            <div class="alfabit__bolim">
+                                                <h4 class="tuman">Xatirchi tumani</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+                    <a href="signin.html" class="home__sinin"><button class="header__btn">Войти</button></a>
+                </div>
+            </div>
+            <div class="menu">
+                <ul >
+                    <li><a href="#">Продукты <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Еда быстрого приготовления <i id="headerbottom"
+                        class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Консервы <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Напитки <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Бытовая химия <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#">Уход за собой <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="#" style="color: #46C578;">Еще <i id="headerbottom"
+                        class="fa-solid fa-chevron-down" style="color: #46C578;"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#">Mission</a></li>
+                                <li><a href="#">Vision</a></li>
+                                <li><a href="#">Team</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+                <div class="headerb__div" style="background-color: #46C578;">
+                    <i class="fa-solid fa-cart-shopping" style="color: #fff;"></i>
+                    <div class="headerbdiv__d">
+                        <h5 class="headerbdiv__title">Корзина</h5>
+                        <p class="headerbd__text">2 400 г.</p>
+                    </div>
+                    <h6 class="headerb__div2">0</h6>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- <div class="sub-menu-2">
+        <ul>
+        <li><a href="#">SEO</a></li>
+        <li><a href="#">Social Media</a></li>
+        <li><a href="#">Emial Marketing</a></li>
+        </ul>
+    </div> -->
+
+    <!-- Header finish  -->
+
+    <div class="banner__one">
+        <main class="banner__main">
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="divslide">
+                            <div class="banner__left">
+                                <h1 class="bannerleft__title">Всегда свежие молочные продукты</h1>
+                                <p class="bannerleft__text">Только качественные товары, за которыми мы всегда следим</p>
+                                <button class="bannerleft__btn">Подробнее</button>
+                            </div>
+                            <div class="banner__right">
+                                <img src="./husanboy.pic/Rectangle 3.png" alt="Banner img 1" class="bannerright__img">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="divslide">
+                            <div class="banner__left">
+                                <h1 class="bannerleft__title">Всегда свежие молочные продукты</h1>
+                                <p class="bannerleft__text">Только качественные товары, за которыми мы всегда следим</p>
+                                <button class="bannerleft__btn">Подробнее</button>
+                            </div>
+                            <div class="banner__right">
+                                <img src="./husanboy.pic/Rectangle 3.png" alt="Banner img 1" class="bannerright__img">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="divslide">
+                            <div class="banner__left">
+                                <h1 class="bannerleft__title">Всегда свежие молочные продукты</h1>
+                                <p class="bannerleft__text">Только качественные товары, за которыми мы всегда следим</p>
+                                <button class="bannerleft__btn">Подробнее</button>
+                            </div>
+                            <div class="banner__right">
+                                <img src="./husanboy.pic/Rectangle 3.png" alt="Banner img 1" class="bannerright__img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next " id="btnright"></div>
+                <div class="swiper-button-prev " id="btnleft"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+
+            <div class="bannerone__bottom">
+                <div class="bannerbot__left">
+                    <img src="./husanboy.pic/artage-io-thumb-16198c8e109d22e6d72d411c890c655a 1.png"
+                        alt="Banner bottom left rasmi" class="bannerbotl__img">
+                    <h4 class="bannerbotl__title">Горячие блюда</h4>
+                    <p class="bannerbotl__text">Вкуснейшие блюда из 4 ресторанов</p>
+
+                </div>
+                <div class="bannerbot__right">
+                    <div class="bannerbotr__card1 boshqanom">
+                        <img src="./husanboy.pic/m_m_PNG33 1.png" alt="Banner bottom rightning card 1 rasmi"
+                            class="bannerbotr__card1img">
+                        <h4 class="bannerbotrcard1__title">Новинки</h4>
+                        <p class="bannerbotrcard1__text">Новые позиции</p>
+                    </div>
+                    <div class="bannerbotr__card2 boshqanom">
+                        <img src="./husanboy.pic/disc 1.png" alt="Banner bottom rightning card 2 rasmi"
+                            class="bannerbotr__card2img">
+                        <h4 class="bannerbotrcard1__title">Акции</h4>
+                        <p class="bannerbotrcard1__text">Лучшие цены</p>
+                    </div>
+                    <div class="bannerbotr__card3 boshqanom">
+                        <img src="./husanboy.pic/image 5.png" alt="Banner bottom rightning card 3 rasmi"
+                            class="bannerbotr__card3img">
+                        <h4 class="bannerbotrcard1__title titleboshqa">Комплекты</h4>
+                        <p class="bannerbotrcard1__text">Все в одном</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- banner one finish -->
+    
+<div class="nom">
+    
+    <div class="aksiya">
+        <div class="aksiya__main">
+            <div class="aksiya__textdiv">
+                <h1 class="aksiya__title">Акции</h1>
+                <p class="aksiya__text">Cмотреть все</p>
+            </div>
+            <div class="aksiya__carddiv">
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="4">24 320 тг.</h4>
+                        <button class="aksiyacard__btn aksiyabtn"> <b id="num1">--</b><span id="result"> 0 </span><b id="num2">+</b></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh ">24 320 тг.</h4>
+                        <button class="aksiyacard__btn aksiyabtn">
+                            <b id="num3">--</b>
+                            <span id="result2"> 0 </span>
+                            <b id="num4">+</b></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- aksiya finish  -->
+
+    <div class="aksiya">
+        <div class="aksiya__main">
+            <div class="aksiya__textdiv">
+                <h1 class="aksiya__title">Новинки</h1>
+                <p class="aksiya__text">Cмотреть все</p>
+            </div>
+            <div class="aksiya__carddiv">
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <div class="aksiyacard__div aksiyacardboshqa">
+                        <h4 class="aksiyacard__narh aksiyacardtan">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <div class="aksiyacard__div aksiyacardboshqa">
+                        <h4 class="aksiyacard__narh aksiyacardtan">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <div class="aksiyacard__div aksiyacardboshqa">
+                        <h4 class="aksiyacard__narh aksiyacardtan">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <div class="aksiyacard__div aksiyacardboshqa">
+                        <h4 class="aksiyacard__narh aksiyacardtan">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- novinki finish -->
+
+    <div class="aksiya">
+        <div class="aksiya__main">
+            <div class="aksiya__textdiv">
+                <h1 class="aksiya__title">Популярные товары</h1>
+                <p class="aksiya__text">Cмотреть все</p>
+            </div>
+            <div class="aksiya__carddiv">
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="4">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+            </div>
+            <div class="aksiya__carddiv">
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="4">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+                <div class="aksiya__card">
+                    <img src="./husanboy.pic/54c248be42dcd78a3248107e232b9da8.png" alt="aksiya card img"
+                        class="aksiyacard__img">
+                    <h5 class="aksiyacard__title">Конина тушеная Улан, есть
+                        возможность в 2 строки</h5>
+                    <p class="aksiyacard__text">В наличии: 11 шт.</p>
+                    <p class="aksiyacard__gr">Вес: 130гр</p>
+                    <h4 class="aksiyacard__oldnarh">28 030 тг.</h4>
+                    <div class="aksiyacard__div">
+                        <h4 class="aksiyacard__narh">24 320 тг.</h4>
+                        <button class="aksiyacard__btn"> <a href="korzinka/korzinka.html">В корзину</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Популярные товары finish-->
+
+    <script src="script.js"></script>
+</body>
+
+</html>

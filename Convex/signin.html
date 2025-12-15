@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="signin.css">   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    
+   <link
+     rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css"
+   />
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+   
+</head>
+<body>
+    <div class="body__main">
+        <div class="signIn__page">
+            <div class="signIn__header">
+                <a href="index.html" class="loginlogo__home"><img src="./husanboy.pic/image 1.png" alt="Sign In icon" class="signIn__icon"></a>
+                <div class="signIn__textdiv">
+                    <p class="signIn__text">Назад на главную</p>
+                    <a href="index.html" class="logo__chiqish"><i class="fa-solid fa-circle-xmark" style="color: #46C578;" id="signIn__chiqish"></i></a>
+                </div>
+            </div>
+            <div class="signIn__body container">
+                <h1 class="sin__vxod">Вход</h1>
+                <form id="signIn__bodydiv login" onsubmit="process(event)">
+                    <h5 class="sintext__one">Email</h5>
+                    <input  class="sinInput__one" placeholder="Введите ваш номер телефона" name="Telefon raqam" required  type="email">
+                    <h5 class="sintext__two">Пароль</h5>
+                    <input type="password" class="sinInput__two" placeholder="Введите пароль" name="Password" required>
+                    <div class="sindiv__one">
+                        <div class="soindiv__two">
+                            <div class="sin__rectangle">
+                                <input type="checkbox" name="" id="nimadir">
+                            </div>
+                            <p class="sinrectangle__text">Запомнить меня</p>
+                        </div>
+                        <p class="sin__texttwo">Забыли пароль?</p>
+                    </div>
+                    <div class="hrefbtn">
+                    <button type="button" class="sin__button loginbtn" onclick="login()">Войти</button>
+                    </div>
+                    <h5 class="sin__textfour">или</h5>
+                    <button type="button" class="sinbtn__two">Зарегистрироваться</button>
+                </form>
+                
+            </div>
+        </div>
+    </div>
+
+
+    <div class="body__main2">
+        <div class="signIn__page">
+            <div class="signIn__header">
+                <a href="index.html" class="regislogo__home"><img src="./husanboy.pic/image 1.png" alt="Sign In icon" class="signIn__icon"></a>
+                <div class="signIn__textdiv">
+                    <p class="signIn__text">Назад на главную</p>
+                    <a href="index.html" class="regis__chiqish"><i class="fa-solid fa-circle-xmark" style="color: #46C578;" id="signIn__chiqish"></i></a>
+                </div>
+            </div>
+            <form id="signIn__body"  >
+                <h1 class="sin__vxod">Регистрация</h1>
+                <div class="signIn__bodydiv">
+                    <h5 class="sintext__one">Номер телефона*</h5>
+                    <input  class="sinInput__one numberinput" placeholder="Введите ваш номер телефона" required name="Telefon raqam" id="phone2" type="tel">
+                    <h5 class="sintext__one">Дата рождения*</h5>
+    
+                    <div class="sip__datadiv">
+                    <input type="date" class="signup__den1 data" >
+    
+              
+                    </div>
+                    <h5 class="sintext__one">Фамилия*</h5>
+                    <input type="text" class="sinInput__one familya" placeholder="Введите фамилию" required name="Familya">
+                    <h5 class="sintext__one">Имя*</h5>
+                    <input type="text" class="sinInput__one ism" placeholder="Введите ваше имя" required name="Ism">
+                    <h5 class="sintext__one">Password*</h5>
+    
+                    <input type="password" class="sinInput__one password" placeholder="Введите пароль" required name="Password">
+                    
+    
+                    <h5 class="sintext__two">Email*</h5>
+                    <input type="email" class="sinInput__two email" placeholder="Введите вашу почту" required name="Email addres">
+                    <div class="sindiv__one">
+                        
+                            <div class="sin__rectangle"><input type="checkbox" name="" id="checkbox"></div>
+                            <p class="sinrectangle__text">Я подтверждаю, что ознакомлен и согласен с условиями <span>публичной оферты</span> электронного магазина Convex</p>
+                       
+                        
+                    </div>
+                    <button type="button" class="sin__button" onclick="register()">Регистрация</button>
+                    <h5 class="sintext__two2">Мы отправим вам SMS с кодом подтверждения</h5>
+                    <h5 class="sin__textfour">или</h5>
+                    <button type="button" class="sinbtn__two2">У меня уже есть аккаунт</button>
+                </div>
+                
+            </form>
+        </div>
+    </div>
+
+
+
+<div class="alert__container">
+    <div class="box__alert">
+        <div class="boxalert__text">
+            <div class="boxtext__icon"><i class="fa-solid fa-check" style="color: rgba(240, 246, 251, 0.678);" id="boxtexticon"></i></div>
+            <h4 class="boxtxt__text">Muaffaqiyatli ro'yxatdan o'tildi!</h4>
+        </div>
+        <button class="boxalert__btn"><i class="fa-solid fa-xmark" style="color: #0561ff;" id="boxbtnicon"></i></button>
+        <div class="box__toast"></div>
+    </div>
+    
+    
+    <div class="login__alert">
+        <div class="login__text">
+            <div class="logintext__icon"><i class="fa-solid fa-check" style="color: rgba(240, 246, 251, 0.678);" id="logintxticon"></i></div>
+            <h4 class="logintxt__text">Kirish muvaffaqiyatli!</h4>
+        </div>
+        <button class="login__btn"><i class="fa-solid fa-xmark" style="color: #0561ff;" id="loginbtn"></i></button>
+        <div class="login__toast"></div>
+    </div>
+    
+    
+    <div class=" yashil">
+        <div class="yashil__text">
+            <div class="yashiltext__icon" ><i class="fa-solid fa-check" style="color: rgba(240, 246, 251, 0.678);" id="yashiltxticon"></i></div>
+            <h4 class="yashiltxt">Bu foydalanuvchi nomi allaqachon ro'yxatdan o'tgan!</h4>
+        </div>
+        <button class="yashiltextbtn"><i class="fa-solid fa-xmark" style="color: rgb(5, 143, 5);" id="yashilbtnicon"></i></button>
+        <div class="yashil__toast"></div>
+    </div>
+    
+    
+    <div class="qizil">
+        <div class="qizil__text">
+            <div class="qiziltext__icon"><i class="fa-solid fa-check" style="color: rgba(240, 246, 251, 0.678);" id="qiziltexticon"></i></div>
+            <h4 class="qiziltxt__text">Noto'g'ri email yoki parol!</h4>
+        </div>
+        <button class="qizilalert__btn"><i class="fa-solid fa-xmark" style="color: rgb(172, 7, 7);" id="qizilbtnicon"></i></button>
+        <div class="qizil__toast"></div>
+    </div>
+</div>
+
+
+    <script>
+        // const phoneInputField = document.querySelector("#phone");
+        // const phoneInput = window.intlTelInput(phoneInputField, {
+        //   utilsScript:
+        //     "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+        // });
+
+        // body__main2
+
+        const phoneInputField2 = document.querySelector("#phone2");
+        const phoneInput2 = window.intlTelInput(phoneInputField2, {
+          utilsScript:
+            "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+        });
+      </script>
+    <script src="sigin.js"></script>
+
+</body>
+</html>

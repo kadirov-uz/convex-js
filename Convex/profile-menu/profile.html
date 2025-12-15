@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile-menu</title>
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- header page -->
+
+    <div class="header">
+        <div class="header__main">
+            <div class="header__top">
+                <div class="headericon__div">
+                    <img src="./../husanboy.pic/image 1.png" alt="" class="header__log">
+                    <div class="headericon__textdiv">
+                        <p class="headertop__text">Бесплатный звонок</p>
+                        <p class="headertext__narh">8 800 080 5011</p>
+                    </div>
+                </div>
+
+                <input type="text" class="header__input" id="search-input" onkeyup="myFunction()" placeholder="Поиск товаров">
+
+                <div class="headerright__div">
+                    <div class="headerright__div2">
+                        <p class="headerrightdiv__joy"><i id="headerjoyicon" class="fa-solid fa-location-dot"
+                                style="color: #46C578"></i>ЕЦ-166/4</p>
+                        <p class="headerrightdiv__text">Нур-Султан</p>
+                    </div>
+                    <div class="menu">
+                        <ul >
+                    <li><a href="#">Малахов Виктор <i id="headerbottom" class="fa-solid fa-chevron-down"></i></a>
+                        <div class="click">
+                            <ul>
+                                <li><a href="#"><i class="fa-solid fa-user"></i>Профиль</a></li>
+                                <li><a href="#"><i class="fa-solid fa-clock-rotate-left"></i> История заказов</a></li>
+                                <li><a href="#"><i class="fa-solid fa-rectangle-ad"></i>Мои промокоды (2)</a></li>
+                                <li><a href="#"> <i class="fa-regular fa-bell"></i>Уведомления (0)</a></li>
+                                <li><a href="#"><i class="fa-solid fa-comment-dollar"></i>Баланс</a></li>
+                                <li><a href="#"><i class="fa-solid fa-lock"></i>Cменить пароль</a></li>
+                                <li><a href="#" class="exit"><i class="fa-regular fa-circle-xmark"></i>Выход</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>    
+    <!-- container start  -->
+
+    <div class="container">
+        <div class="container-left">
+            <img src="./img/Balance.png" alt="" class="balans-img">
+            <div class="profile-card bos1">
+                <i class="fa-solid fa-user"></i>
+                <p>Профиль</p>
+            </div>
+            <div class="istoriya-card bos2">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <p>История заказов</p>
+            </div>
+            <div class="moypromokod-card bos3">
+                <i class="fa-solid fa-rectangle-ad"></i>
+                <p>Мои промокоды</p>
+            </div>
+            <div class="uvedamleniya-card bos4">
+                <i class="fa-regular fa-bell"></i>
+                <p>Уведомления</p>
+            </div>
+            <div class="balans-card bos5">
+                <i class="fa-solid fa-comment-dollar"></i>
+                <p>Баланс</p>
+            </div>
+        </div>
+
+
+        <div class="container-right">
+            <div class="right">
+            <div class="profile-name">Ваш профиль</div>
+            <div class="profile-grid">
+            <div class="familya">
+                <p>Фамилия</p>
+                <input type="text" placeholder="Малахов" class="input">
+            </div>
+            <div class="ism">
+                <p>Малахов</p>
+                <input type="text" placeholder="Виктор" class="input">
+            </div>
+            <div class="tugilgankun">
+                <p>Дата рождения</p>
+                <input type="text" placeholder="24.10.1976" class="input">
+            </div>
+            <div class="telefonraqam">
+                <p>Мобильный телефон</p>
+                <input type="tel" placeholder="+7 (707) 998-61-63" class="input">
+            </div>
+            <div class="email">
+                <p>Email</p>
+                <input type="email" placeholder="viktor@gmail.com" class="input">
+            </div>
+            <div class="pol">
+                <p>Пол</p>
+                <input type="text" name="" placeholder="Мужской" class="input">
+            </div>
+        </div>
+            <button class="tahrirlash">Редактировать данные</button>
+        </div>
+
+
+        <!-- container2 start  -->
+
+        <div class="right2">
+            <img src="./img/History List.png" alt="">
+            <img src="./img/History List (1).png" alt="">
+            <img src="./img/History List.png" alt="">
+        </div>
+        <div class="right3">
+            <div class="pro-head">
+                <button class="aktiv aktiv1">Активные промокоды</button>
+                <button class="aktiv aktiv2">Использованные промокоды</button>
+                <button class="aktiv3">Как использовать промокоды?</button>
+            </div>
+                <div class="pro-container1">
+                    <div> <div class="yumaloq"></div>
+                    <p class="p1">Бесплатная доставка от 20 000 тг. <br> <span class="p2">Категория:</span><span class="green"> Все</span></p></div>
+                   
+                    <div class="promokodr">Промокод: <span class="promokodr1">8080</span></div>
+            </div>
+            <div class="pro-container2">
+                <p class="p1">Бесплатная доставка от 20 000 тг. <br> <span class="p2">Категория:</span><span class="green"> Все</span></p>
+               
+                <div class="promokodr2">Промокод: <span class="promokodr3">8080</span></div>
+        </div>
+
+        </div>
+        <div class="right4">            
+            <div class="right4-head">
+            <button class="aktiv4 aktiv5">Новые уведомления</button>
+            <button class="aktiv4 aktiv6">Прочитанные уведомления</button>
+        </div>
+
+        <div class="right4-body">
+            <div class="right4-container">
+                <div class="c1">
+                <div class="yumaloq2"></div>
+                <p class="balans-p">Пополнение баланса на 20 000 тг.</p></div>
+                <div class="c"><p class="vaqt">04.12.20 04:20</p>
+                <i id="down" class="fa-solid fa-chevron-down"></i></div>
+                <p class="ps">Ваш баланс пополнен на сумму 1000.00 тенге через EPAYWEBKZT</p>
+            </div>
+            <div class="right4-container">
+                <div class="c1">
+                <div class="yumaloq2"></div>
+                <p class="balans-p">Пополнение баланса 31 000 тг.</p></div>
+                <div class="c"><p class="vaqt">04.12.20 04:20</p>
+                <i id="down" class="fa-solid fa-chevron-down"></i></div>
+                <p class="ps">Ваш баланс пополнен на сумму 1000.00 тенге через EPAYWEBKZT</p>
+
+            </div>
+            <div class="right4-container">
+                <div class="c1">
+                <div class="yumaloq2"></div>
+                <p class="balans-p">Обновления на сайте</p></div>
+                <div class="c"><p class="vaqt">04.12.20 04:20</p>
+                <i id="down" class="fa-solid fa-chevron-down"></i></div>
+                <p class="ps">Ваш баланс пополнен на сумму 1000.00 тенге через EPAYWEBKZT</p>
+
+            </div>
+        </div>
+
+
+        <div class="right4-body2">
+            <div class="right4-container">
+                <p class="balans-p">Пополнение баланса на 20 000 тг.</p>
+                <div class="c"><p class="vaqt">04.12.20 04:20</p>
+                <i id="down" class="fa-solid fa-chevron-down"></i></div>
+                <p class="ps">Ваш баланс пополнен на сумму 1000.00 тенге через EPAYWEBKZT</p>
+            </div>
+            <div class="right4-container">
+                <p class="balans-p">Пополнение баланса 31 000 тг.</p>
+                <div class="c"><p class="vaqt">04.12.20 04:20</p>
+                <i id="down" class="fa-solid fa-chevron-down"></i></div>
+                <p class="ps">Ваш баланс пополнен на сумму 1000.00 тенге через EPAYWEBKZT</p>
+
+            </div>
+            <div class="right4-container">
+                <p class="balans-p">Обновления на сайте</p>
+                <div class="c"><p class="vaqt">04.12.20 04:20</p>
+                <i id="down" class="fa-solid fa-chevron-down"></i></div>
+                <p class="ps">Ваш баланс пополнен на сумму 1000.00 тенге через EPAYWEBKZT</p>
+
+            </div>
+        </div>
+
+
+    </div>
+
+
+        <div class="right5"><h1>Bratim balansingizda umman pul yo'g'u</h1></div>
+
+
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+<!-- footer start  -->
+
+
+<div class="footer-container">
+    <div class="footer-bolim">
+        <div class="bolim1">О компании</div>
+        <div class="bolim1">Вопрос-Ответ</div>
+        <div class="bolim1">Новости</div>
+        <div class="bolim1">Контакты</div>
+        <div class="bolim1">Пополнение баланса</div>
+    </div>
+    <div class="footer-bolim2">
+        <div class="nomer">Бесплатно по Казахстану</div>
+        <div class="nomer1">8 800 080 50 11</div>
+        <div class="nomer1">8 727 225 50 11</div>
+    </div>
+</div>
+
+<div class="ulanishlar">
+    <div class="ulanish">
+        <div class="ulanish1">2020 © Convex</div>
+        <div class="ulanish1">Политика конфиденциальности</div>
+        <div class="ulanish1">Публичная оферта</div>
+        <div class="ulanish1">Условия возврата</div>
+        <div class="facebok"><i class="fa-brands fa-facebook-f"></i></div>
+        <div class="facebok"><i class="fa-brands fa-instagram"></i></div>
+        <div class="facebok"><i class="fa-brands fa-twitter"></i></div>
+        
+    </div>
+    <div class="ulanish2">
+        <img src="../korzinka/img/age-limit 1.png" alt="">
+    </div>
+</div>
+
+
+    
+
+<script src="profile.js"></script>
+</body>     
+</html>       
